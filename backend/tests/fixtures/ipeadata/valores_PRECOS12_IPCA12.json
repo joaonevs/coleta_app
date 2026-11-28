@@ -1,0 +1,110 @@
+{
+ "@odata.context": "http://www.ipeadata.gov.br/api/odata4/$metadata#Collection(Ipeadata.OData4.Models.Valor)",
+ "value": [
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1979-12-01T00:00:00-02:00",
+   "VALVALOR": 7.6183e-09,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-01-01T00:00:00-02:00",
+   "VALVALOR": 8.1223e-09,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-02-01T00:00:00-02:00",
+   "VALVALOR": 8.4973e-09,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-03-01T00:00:00-03:00",
+   "VALVALOR": 9.0104e-09,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-04-01T00:00:00-03:00",
+   "VALVALOR": 9.4867e-09,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-05-01T00:00:00-03:00",
+   "VALVALOR": 1.00277e-08,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-06-01T00:00:00-03:00",
+   "VALVALOR": 1.05597e-08,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-07-01T00:00:00-03:00",
+   "VALVALOR": 1.11453e-08,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-08-01T00:00:00-03:00",
+   "VALVALOR": 1.16965e-08,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-09-01T00:00:00-03:00",
+   "VALVALOR": 1.21913e-08,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-10-01T00:00:00-03:00",
+   "VALVALOR": 1.33471e-08,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "1980-11-01T00:00:00-03:00",
+   "VALVALOR": 1.42378e-08,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "2026-07-01T00:00:00-03:00",
+   "VALVALOR": 7657.73,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "2026-08-01T00:00:00-03:00",
+   "VALVALOR": 7633.23,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  },
+  {
+   "SERCODIGO": "PRECOS12_IPCA12",
+   "VALDATA": "2026-09-01T00:00:00-03:00",
+   "VALVALOR": 7695.82,
+   "NIVNOME": "",
+   "TERCODIGO": ""
+  }
+ ]
+}
